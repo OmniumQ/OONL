@@ -1,0 +1,25 @@
+8 Aralık 2026 araştırma arşivi; paketleme doğrulaması.
+Özgün dosyalar: 57
+Python sözdizimi hataları: 0
+
+SHA-256 özgün kaynak eşleşmesi: tamamı doğrulandı.
+Yeni deney yürütülmedi.
+
+CSV veri satırları (başlık hariç):
+SOURCE_MANIFEST.csv: 57
+experiments/OONL_KUANTUM_SORT_R02/order.csv: 21
+experiments/OONL_KUANTUM_SORT_R02/quantum.csv: 50
+experiments/OONL_KUANTUM_SORT_R02/scale.csv: 5
+experiments/OONL_KUANTUM_SORT_R02/sort.csv: 36
+experiments/OONL_KUANTUM_SORT_R02/ties.csv: 12
+experiments/OONL_ORNEK_R01/results.csv: 10
+related_ucm/ONL_UCM_BIRLESIK_R01/certificate.csv: 9
+related_ucm/ONL_UCM_BIRLESIK_R01/history.csv: 720
+related_ucm/ONL_UCM_BIRLESIK_R01/reduction.csv: 12
+related_ucm/ONL_UCM_BIRLESIK_R01/results.csv: 9
+related_ucm/ONL_UCM_LITERATUR_KARSILASTIRMA/bundle.csv: 300
+related_ucm/ONL_UCM_LITERATUR_KARSILASTIRMA/clifford.csv: 500
+related_ucm/ONL_UCM_LITERATUR_KARSILASTIRMA/dynamics.csv: 12
+related_ucm/ONL_UCM_LITERATUR_KARSILASTIRMA/scale.csv: 7
+related_ucm/ONL_UCM_LITERATUR_KARSILASTIRMA/source/feedback_dynamic.csv: 12
+related_ucm/ONL_UCM_LITERATUR_KARSILASTIRMA/source/feedback_wfa.csv: 3

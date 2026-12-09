@@ -1,0 +1,1 @@
+OONL_ORNEK_R01 özgün dizininde `check.py` ve `results.csv` vardır; özgün README bulunmadığı için açıklama `docs/ARASTIRMA_TR.md` içinde hazırlanmıştır. Kaynak kodu değiştirilmedi. 128 blok için sonsuz seri yaklaşımı kodun standart çıktısında, sonlu boyutlar CSV içindedir.

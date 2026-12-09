@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Please cite this research archive if you use it."
+title: "OONL: Omnium Omega Number Line — Research record, 8 December 2026"
+type: software
+authors:
+  - family-names: "Öcal"
+    given-names: "Niyazi"
+    orcid: "https://orcid.org/0009-0003-6379-1479"
+version: "2026-12-08"

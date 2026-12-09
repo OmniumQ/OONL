@@ -1,0 +1,3 @@
+Bu şema, kullanıcının onayladığı sade sayı doğrusu gösteriminin GitHub için vektörel yeniden çizimidir. −0 ve +0 aynı ortak merkez Ω₀ içindeki yönlü durumların gösterimidir; çizimdeki yatay ayrım ayrı fiziksel merkez anlamına gelmez. OONL küreleri matematiksel lifleri temsil eder; fiziksel nesne veya sabit yarımküre ayrımı değildir. Şemalar ölçekli değildir.
+
+The schematic is a vector redraw of the approved simple number-line representation. Horizontal spacing is symbolic, not a separation into multiple source centres. OONL spheres denote mathematical internal fibres, not physical objects or mandatory hemispheres.

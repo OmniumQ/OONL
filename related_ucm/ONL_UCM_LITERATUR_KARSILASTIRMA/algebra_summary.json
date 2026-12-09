@@ -1,0 +1,19 @@
+{
+  "clifford_associativity": 512,
+  "old_ar_products": 1875,
+  "old_ar_divisions": 1500,
+  "old_ar_singular": 375,
+  "clifford_full_ops": 1500,
+  "clifford_divisions": 462,
+  "clifford_singular": 38,
+  "projection_product_diff": 466,
+  "bundle_correct": 1200,
+  "bundle_naive": {
+    "naive_add_diff": 300,
+    "naive_sub_diff": 300,
+    "naive_mul_diff": 300,
+    "naive_div_diff": 300
+  },
+  "bundle_basis_pairs": 192,
+  "bundle_composition": 27
+}

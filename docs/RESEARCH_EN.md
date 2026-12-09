@@ -1,0 +1,11 @@
+# OONL — research record, 8 December 2026
+
+OONL extends ONL and OMNL by giving each number, including the common source, an internal dynamic geometry with positive/negative directions. The sphere is an abstract mathematical representation and may have arbitrary or infinite state dimension. Quantum superposition is the physical interpretation only where a suitable Hilbert-space realisation is specified.
+
+R01 uses A=2I+E and B=3I+F in direction-dependent two-dimensional blocks; odd leftover scalar blocks have neutral internal operators. Addition, subtraction, multiplication and right division are recorded in ten finite dimensions from 1 to 128 and a convergent infinite direct sum with geometric weights. The infinite product expectation is 6.3638850387+0.8254331699i, with truncation norm 2^(-N/2). Noncommutative ordered expectations need not be observable measurement outcomes.
+
+R02 applies U_j(t)=cos(t)I−i sin(t)F_j. Maximum weighted transition probability is approximately 0.7261163579. Order-dependent fidelity, normalisation, state-vector scaling and sorting are documented. The 20-qubit-equivalent structured CPU example uses 1,048,576 amplitudes, with a median vector update of 11.04 ms. The dense-matrix size is theoretical. Ordinary sorting tests reduce key evaluations by 61.11%, but the cached comparator needs the same number of keys; tie cases lose the advantage. This is not a hardware quantum benchmark or a quantum sorting algorithm.
+
+The geometry discussion compares Cartesian probability, radial and spherical state representation. Equal transition probabilities at π/4 and 3π/4 conceal opposite internal y coordinates. Angles, norms, powers, ratios and the planar ellipse are derived features of the selected model, not new physical observables. A coordinate change alone does not change the evolution law.
+
+The complete numerical tables and formulae are in [ARASTIRMA_TR.md](ARASTIRMA_TR.md) and the original experiment files. The related Clifford, algebra-bundle and tensor-train studies appear in [SHARED_UCM_EN.md](SHARED_UCM_EN.md). Parameters are illustrative; general OONL arithmetic, an infinite-dimensional integrated UCM theorem and hardware speedups are not established.

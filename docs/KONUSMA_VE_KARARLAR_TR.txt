@@ -1,0 +1,30 @@
+OONL — 8 Aralık 2026
+Kaynak: ana arşivdeki özgün konu bazlı görüşme derlemesinden ilgili alıntılar. Birebir tam sohbet dışa aktarımı değildir.
+
+Kullanıcı: "OMNL dorusunda bir ust modeline geciyoruz. OONL Omnium Omega Nuber Line :)" (önceki bağlam kaydı)
+Kullanıcı: "OMNL de kaynak merkesli gene amam kaynak dahil tum sayılar super sposizyonda ve her sayı bir kure gibi dusun etarfında - ve + kaplamış. Duruma goe koşullaragore aynı ONL ve dier ONL lerdeki mantık ile hesaplanır ve hareket eder. tuhaf değil mi?" (önceki bağlam kaydı)
+Yanıt: OONL, tek merkez ve her sayı için dinamik içsel yönler. İki durum örnek, zorunlu sınırlama değil.
+Kullanıcı: "matematik tet knedi dili fizikte super posizyon"
+Yanıt: Matematik kendi diliyle, fizik süperpozisyon kavramıyla. İçsel durum, çoklu temsil, ± yön, kaynak etkileşimi, küresel geometri, koşullu seçim; fiziksel nesne varsayılmadı. ONL/OMNL/UCM korunur.
+Kullanıcı: "ornek bir hesaplama yapa bilirmiyiz cebirsel ONL  kuantum cebiri ONL UCM si toplama carmpa bolme çıkarma bunları  1 2 3 4 5 d Sondus D de softeslim neye beziyor olacak"
+Yanıt: OONL_ORNEK_R01; 2I+E ve 3I+F, 1D–5D, ∞D, E=Z, Fθ=cosθ Z+sinθ X; dört işlem, sıralı beklentiler, sonsuz ağırlıklar ve kesme normu. Özgün kod ve ham sonuçlar ile denklem indeksi.
+Kullanıcı: "kunatum hesaplama ve sırlama için nasıl spuçlar elde ederiz ölçeklendime icin ne ler vad ediyor hesaplarmsın  buyuk sacmalıklarla urasıyoruz artık :)"
+Yanıt: OONL_KUANTUM_SORT_R02; durum geçişi, fidelity, norm, 1.048.576 durum ve 32768 kaynak SORT. 48 senaryo, %61.11 anahtar azalması, 2.29x süre farkı; eşitliklerde avantaj yok. CPU, fiziksel kuantum donanımı değil.
+Kullanıcı: "grafi kullanıyorsun ONL yada OONL grafi kulanırsan sonuç farklı olur ?" (image(1).webp)
+Yanıt: Kartezyen, ONL radyal ve OONL küresel gösterim; t=π/4 ve 3π/4 aynı P, farklı y. Görselleştirme tek başına hesaplama yasasını değiştirmez.
+Kullanıcı: "açısı radyanı derecesi aradaki fark yada ustsel kareleri yada bolnumler bir anlam ifade etmiyormu ?"
+Yanıt: açısal fark, radyan, derece, yarıçap, norm, saflık, kuvvet, bölümler, küresel alan/hacim, elips; denklem ve değerler 03 dosyasında. Açı birimleri bağımsız bilgi değil.
+Kullanıcı: "ONL bri seyler tattıysa guzel buar ust seviyeler"
+Yanıt: ONL temel, OMNL bütünleşik, OONL geometrik ve dinamik üst model. Standart matematikle özgün katkı ayrılmalı.
+Kullanıcı: "sayıları kure gibi dusunme dogru mu onları bir fize soktuk cuni ?"
+Yanıt: Sayı fiziksel nesne değil; Riemann küresi, kuaterniyon, lif demetleri, Bloch karşılaştırmaları. X_n=(n,r,θ,φ,Ψ); S^1,S^2,S^3,...,S(H), top. Geometri aritmetik yasasına katılmalı.
+Kullanıcı: "tam da boyle dusundum gibi ok. bu arada ONL benzeri yada Dier sayı doruları gibi bir çalışma var mı litararurde ? guncel litaraturde"
+Yanıt: Omnion, Omega Number System, Unzero, transreal, hibrit, dual/hyperdual, sürreal, lif demeti, Clifford, Bloch, rank-adaptif ağlar. Eşdeğer sistem bulunmadığı bildirildi; özgünlük ispatı değil.
+Kullanıcı: "işemze yarayacak br sey varmı ? ONL bakışı ve hesaplamalrı UCM için"
+Yanıt: Unzero metni incelendi; lim ε→0 [ε(n/ε)]=n, Ø yutucu işlemler bilgi kaybı; A=3ε²,B=2ε³, A/B=3/(2ε), B/A=2ε/3; yön/mertebe/katsayı korunmalı. Metin arşivde, bilimsel kurucu kaynak olarak değil.
+Kullanıcı: "neyse  bu makle iptal b,limse deil cunki bilimsel litaratur de yok sen öenmiz yelrde buldun arsix ten bak mi benim proje icin bencez araştımalar var mı ?"
+Yanıt: Unzero iptal; arXiv odaklı adaylar 2505.07106, 2610.11747, 2606.12480, 1503.00315, 2405.01733, 2603.13990, 2603.20168. Önceki yanıtlarda belirtilen referanslar; bu derlemede yeniden doğrulanmadı. Clifford, cebir demetleri, adaptif rank öncelikli.
+Kullanıcı: "dejenere Clifford cebirleri, cebir demetleri ve rank-adaptif tensör ağları ONL-UCM'nin mevcut matematiksel hesaplamları yap eski uzul ve yeni usul ie yap karşılaştır"
+Yanıt: ONL_UCM_LITERATUR_KARSILASTIRMA; kesin aritmetik, lif taşıma ve TT. Eski AR alt cebiri korunuyor; yeni 8 katsayı, taşımalı 1200/1200; küçük dinamik problemler 19x yavaş, rank-1 büyük örnek 23.4x hızlı. BUG birebir uygulanmadı. Ham kod/CSV korunur.
+Kullanıcı: "bütün UCM bileşenlerinin tek denklemde eksiksiz tamamla .  bu arada performas sorunu kullandımız klasik sistemlerden kaynaklı kuantum bilgisayarlda daha iyi sonuçlar verecektir."
+Yanıt: ONL_UCM_BIRLESIK_R01, R05+X2+Clifford+nonlineer+lif kuplajı, bağlantı ve SORT/AS/RAD/SR/hata geri beslemesi. 9 senaryo,36 çözüm,1800 adım,728D; 9/9 gözlenen fark <.001, 0/9 analitik sertifika <.001; 39 kübit kapasite örneği. Donanım hızlanması hipotez; tüm 44 yöntem ve sonsuz boyut ispatı açık.
