@@ -6,6 +6,7 @@ Niyazi ÖCAL · [ORCID](https://orcid.org/0009-0003-6379-1479) · 8 Aralık 2026
 [Türkçe](README_TR.md) · [English](README.md)
 
 ![OONL sayı doğrusu](figures/oonl_number_line.svg)
+![OONL number line](figures/oonl_number_line_final.svg)
 
 Kaynak Sayı dahil bütün sayıların kendi içsel pozitif/negatif yönleri ve değişken matematiksel durum geometrileri vardır (aday ontoloji). Tek ortak kaynak merkezi korunur. Her sayı küre gibi düşünülebilir; bu fiziksel nesne, iki zorunlu yarımküre veya yalnız 3D şartı değildir. Matematik kendi diliyle; fizik uygun gerçekleştirimde süperpozisyon kavramıyla incelenir.
 
