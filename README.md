@@ -7,6 +7,7 @@ Research record: **8 December 2026** · Candidate research model
 [English](README.md) · [Türkçe](README_TR.md)
 
 ![OONL number line](figures/oonl_number_line.svg)
+![OONL number line](figures/oonl_number_line_final.svg)
 
 OONL preserves a single shared Source Number reference $\Omega_0$. Every number, including the source, may carry dynamically evolving positive and negative internal directions and a mathematical state geometry. A sphere is a representation, not a physical object, not a compulsory two-state system and not a restriction to three dimensions. Mathematical internal states and physical quantum superposition are distinguished. Existing ONL and OMNL mechanisms remain the foundation.
 
